@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="" method="get">
+        <label for="Họ và tên">Họ và tên:</label>
+        <input type="name" name="Name" id="Họ và tên">
+        <br>
+        <label for="Ngày sinh">Ngày sinh:</label>
+        <input type="date" name="Dateofbirth" id="Ngày sinh">
+        <br>
+        <label for="Giới tínhr">Giới tính:</label>
+        <input type="radio" name="Gender" id="Giới tính" value="Male">Nam
+        <input type="radio" name="Gender" id="Giới tính" value="Female">Nữ
+        <br>
+        <label for="CCCD">Số căn cước công dân:</label>
+        <input type="number" name="CCCD" id="CCCD">
+        <br>
+        <label for="Ngày cấp">Ngày cấp:</label>
+        <input type="date" name="date of issue" id="Ngày cấp">
+        <br>
+        <label for="Nơi cấp">Nơi cấp:</label>
+        <input type="text" name="issuing authority" id="Nơi cấp">
+        <br>
+        <label for="Số điện thoaik">Số điện thoại:</label>
+        <input type="tel" name="Telephone" id="Số điện thoại">
+        <br>
+        <label for="Email">Email:</label>
+        <input type="email" name="Email" id="Email">
+        <br>
+        <label for="Địa chỉ thường trú">Địa chỉ thường trú:</label>
+        <textarea name="Permanent address" id="Địa chỉ thường trú"></textarea>
+        <br>
+        <label for="Địa chỉ tạ trú">Địa chỉ tạm trú:</label>
+        <textarea name="Temporary address" id="Địa chỉ tạm trú"></textarea>
+        <br>
+        <label for="Loại căn cước công dân">Loại căn cước công dân:</label>
+        <input type="radio" name="typeofcitizenidentitycard" id="Loại căn cước công dân"
+            value="new citizen identity card"></input>Căn cước công dân mới
+        <input type="radio" name="typeofcitizenidentitycard" id="Loạ căn cước công dân"
+            value="old citizen identity card"></input>Căn cước công dân cũ
+        <br>
+        <label for="Dân tộc">Dân tộc:</label>
+        <input type="text" name="nation" id="Dân tộc">
+        <br>
+        <label for="Tôn giáo">Tôn giáo</label>
+        <input type="text" name="religion" id="Tôn giáo">
+        <br>
+        <label for="Quốc Tịch">Quốc tịch:</label>
+        <input type="text" name="nationally" id="Quốc tịch" value="Việt Nam" readonly>
+        <br>
+        <label for="Họ tên cha/mẹ">Họ tên cha/mẹ:</label>
+        <input type="text" name="Name parent" id="Họ tên cha/mẹ">
+        <br>
+        <label for="Số CMND/CCCD của cha/mẹ ">Số CMND/CCCD của cha/mẹ</label>
+        <input type="number" name="Số CMND/CCCD của cha/mẹ" id="Số CMND/CCCD của cha/mẹ">
+        <br>
+        <label for="Tỉnh/Thành phố">Tỉnh/Thành phố</label>
+        <select name="Tỉnh/Thành phố" id="Tỉnh/Thành phố">
+            <option value="Choose">Chọn Tỉnh/Thành phố</option>
+            <option value="HaNoi">Hà Nội</option>
+            <option value="TP HoChiMinh">Thành phố Hồ Chí Minh</option>
+        </select>
+        <br>
+        <button type="submit">Gửi thông tin</button>
+    </form>
+</body>
+
+</html>
